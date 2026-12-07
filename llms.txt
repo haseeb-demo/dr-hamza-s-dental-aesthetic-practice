@@ -1,0 +1,9 @@
+# /Dr. Hamza's Dental & Aesthetic Practice/
+
+Canonical Origin: https://haseeb-demo.github.io/dr-hamza-s-dental-aesthetic-practice
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/dr-hamza-s-dental-aesthetic-practice/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/dr-hamza-s-dental-aesthetic-practice/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/dr-hamza-s-dental-aesthetic-practice/robots.txt): Crawler rules and permissions.
